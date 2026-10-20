@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-009 · ProofStamp™ Certification Criteria
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
