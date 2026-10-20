@@ -19,7 +19,7 @@ Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
 
 ## Abstract
 
-This specification defines the criteria a product or agent must satisfy to earn ProofStamp™ certification. ProofStamp™ is a certification mark owned by Craig Thomas Ellrod. (Craig Ellrod). It is not software. It cannot be forked, replicated, or self-issued.
+This specification defines the criteria a product or agent must satisfy to earn ProofStamp™ certification. ProofStamp™ is a certification mark owned by Craig Thomas Ellrod. It is not software. It cannot be forked, replicated, or self-issued.
 
 ProofStamp™ certifies that an independent party reviewed a ProofBundle™, confirmed the methodology was sound, and staked their mark on the result.
 
@@ -72,7 +72,7 @@ ProofStamp™ is not:
 - A conformance claim that can be made without a corresponding ProofBundle™
 - A permanent certification that survives product version changes without renewal
 
-A vendor may not display the ProofStamp™ mark without a current valid ProofStamp™ authorization token issued by Craig Ellrod. Unauthorized use of the ProofStamp™ mark is a trademark violation.
+A vendor may not display the ProofStamp™ mark without a current valid ProofStamp™ authorization token issued by Craig Thomas Ellrod. Unauthorized use of the ProofStamp™ mark is a trademark violation.
 
 ---
 
@@ -113,9 +113,9 @@ The certifying authority must review and approve the execution methodology befor
 
 1. Vendor submits a ProofBundle™ to ProofRegister™ via the PP-SPEC-004 API
 2. Vendor requests ProofStamp™ certification review at proofstamp.io
-3. Craig Ellrod reviews the ProofBundle™ for conformance with PP-SPEC-003 through PP-SPEC-008
-4. Craig Ellrod confirms witness eligibility and attestation
-5. Craig Ellrod issues a ProofStamp™ authorization token if all criteria are met
+3. Craig Thomas Ellrod reviews the ProofBundle™ for conformance with PP-SPEC-003 through PP-SPEC-008
+4. Craig Thomas Ellrod confirms witness eligibility and attestation
+5. Craig Thomas Ellrod issues a ProofStamp™ authorization token if all criteria are met
 6. The ProofStamp™ token is added to the ProofBundle™ as `proofstamp.json`
 7. The ProofRecord in ProofRegister™ is updated with the ProofStamp™ ID
 
@@ -141,7 +141,7 @@ The certifying authority must review and approve the execution methodology befor
 }
 ```
 
-The `authorization_signature` is an Ed25519 signature by Craig Ellrod over the canonical JSON of this token excluding the signature field itself. Any party can verify it against the `issuer_public_key` published at proofstamp.io.
+The `authorization_signature` is an Ed25519 signature by Craig Thomas Ellrod over the canonical JSON of this token excluding the signature field itself. Any party can verify it against the `issuer_public_key` published at proofstamp.io.
 
 ---
 
@@ -155,7 +155,7 @@ Renewal requires a new benchmark run and new ProofBundle™ submission. A renewe
 
 ## 7. Revocation
 
-Craig Ellrod may revoke a ProofStamp™ certification if:
+Craig Thomas Ellrod may revoke a ProofStamp™ certification if:
 
 - Material misrepresentation was discovered in the ProofBundle™ or witness attestation
 - The certified product version is no longer in active use or support
@@ -172,13 +172,13 @@ Revocation is permanent and public. The revocation reason is recorded in ProofRe
 
 Enterprise organizations running ProofServer internally may submit bundles to ProofRegister™ and request ProofStamp™ certification for their internal deployments. Certification criteria are identical.
 
-ProofServer software may be open source. ProofStamp™ authorization is always issued by Craig Ellrod. A ProofServer fork cannot issue ProofStamp™. A ProofServer deployment that has not been certified by Craig Ellrod may not display the ProofStamp™ mark.
+ProofServer software may be open source. ProofStamp™ authorization is always issued by Craig Thomas Ellrod. A ProofServer fork cannot issue ProofStamp™. A ProofServer deployment that has not been certified by Craig Thomas Ellrod may not display the ProofStamp™ mark.
 
 ---
 
 ## 9. Conformance
 
-There is no self-conformance mechanism for ProofStamp™. Conformance is determined solely by Craig Ellrod review. A product that meets all technical criteria in Section 3 but has not received a ProofStamp™ authorization token from Craig Ellrod is not ProofStamp™ certified.
+There is no self-conformance mechanism for ProofStamp™. Conformance is determined solely by review by Craig Thomas Ellrod. A product that meets all technical criteria in Section 3 but has not received a ProofStamp™ authorization token from Craig Thomas Ellrod is not ProofStamp™ certified.
 
 ---
 
@@ -197,10 +197,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 10. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
